@@ -1,11 +1,11 @@
-# CFB ScoreBug
+#  ScoreBug
 
-A Windows desktop application that displays live college football scores in a small, always-on-top window.
+A Windows desktop application that displays live scores in a smallwindow.
 
 ## Features
 
 - **Always on Top**: Small window that stays visible while you work
-- **Live Scores**: Shows top 25 CFB games with real-time updates
+- **Live Scores**: Shows top 25 CFB games, NFL ,and NBA with real-time updates
 - **Detailed Info**: Displays team names, scores, game status, time remaining, and down & distance
 - **Auto Refresh**: Updates scores every 45 seconds automatically
 - **Manual Refresh**: Click to refresh immediately
